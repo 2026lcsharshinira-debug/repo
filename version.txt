@@ -2,5 +2,9 @@
 Version: 2.0-main
 =======
 version:2.0-feature
+<<<<<<< HEAD
 >>>>>>> feature-version
 Release notes updated on main.
+=======
+Feature work in progress.
+>>>>>>> 1fd683a (Add feature work note)
