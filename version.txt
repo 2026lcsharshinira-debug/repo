@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Version: 2.0-main
+=======
+version:2.0-feature
+>>>>>>> feature-version
